@@ -11,7 +11,7 @@ schemes supporting range minimum queries from the following paper.
 
 * [2] _The Encoding Complexity of Two Dimensional Range Minimum Data Structures_,
   by Gerth Stølting Brodal, Andrej Brodnik and Pooya Davoodi.
-  arXiv 2026.
+  arXiv 2026. DOI: [10.48550/arXiv.2612.13388](https://doi.org/10.48550/arXiv.2612.13388)
 
 Two encoding schemes are implemented for _m_ x _n_ matrices, 
 achieving respectively encodings of size 
